@@ -1,0 +1,40 @@
+{
+  "project": {
+    "name": "wx-miniapp-ai"
+  },
+  "network": {
+    "timeoutSeconds": 10,
+    "retries": 0,
+    "npmRegistry": "https://registry.npmmirror.com",
+    "proxyUrl": ""
+  },
+  "wechatMiniProgram": {
+    "appid": "wx1234567890abcdef",
+    "privateKeyPath": "/abs/path/private.key",
+    "robot": "1",
+    "version": "0.1.0",
+    "projectPath": "/home/aris/.openclaw/workspace/wx-miniapp-ai",
+    "previewDesc": "ai-preview",
+    "uploadDesc": "ai-upload"
+  },
+  "e2e": {
+    "driver": "simulated",
+    "timeoutMs": 10000,
+    "defaultScenario": "scenarios/smoke.home.json"
+  },
+  "credentials": {
+    "account": "",
+    "password": ""
+  },
+  "github": {
+    "account": "",
+    "password": "",
+    "token": "ghp_xxx",
+    "repoName": "yummy",
+    "repoPrivate": false,
+    "autoCreateRepo": false
+  },
+  "apiKeys": {
+    "exampleService": ""
+  }
+}

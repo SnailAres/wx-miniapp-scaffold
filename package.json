@@ -1,0 +1,24 @@
+{
+  "name": "wx-miniapp-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI-friendly WeChat Mini Program workflow",
+  "scripts": {
+    "doctor": "node scripts/doctor.js",
+    "config:check": "node scripts/config-check.js",
+    "test": "node scripts/run-tests.js",
+    "test:functions": "node scripts/cloud-verify.mjs",
+    "test:api": "node --test cloudhosting/admin-api/test/api.test.js",
+    "lint": "node scripts/lint.js",
+    "e2e": "node scripts/e2e.js",
+    "e2e:automator": "node scripts/e2e.js --driver automator",
+    "dev:notes": "node scripts/dev-notes.js",
+    "preview": "node scripts/preview.js",
+    "upload": "node scripts/upload.js",
+    "setup:network": "bash scripts/setup-network-failfast.sh",
+    "setup:ci": "bash scripts/install-miniprogram-ci-failfast.sh",
+    "repo:create": "node scripts/github-create-repo.js",
+    "handoff:check": "bash scripts/handoff-checklist.sh",
+    "ci": "npm run doctor && npm run lint && npm run test && npm run e2e"
+  }
+}

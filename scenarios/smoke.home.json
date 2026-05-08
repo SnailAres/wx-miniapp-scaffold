@@ -1,0 +1,26 @@
+{
+  "name": "smoke.home",
+  "driver": "simulated",
+  "startRoute": "/pages/home/index",
+  "mock": {
+    "routes": {
+      "/pages/home/index": {
+        "home-screen": { "text": "" },
+        "home-title": { "text": "宝藏零食库" },
+        "search-btn": { "text": "搜索", "nextRoute": "/pages/search/index" },
+        "search-input": { "text": "" }
+      },
+      "/pages/search/index": {
+        "search-title": { "text": "搜索" }
+      }
+    }
+  },
+  "steps": [
+    { "action": "goto", "route": "/pages/home/index" },
+    { "action": "assertExists", "selector": "[data-testid=\"home-screen\"]" },
+    { "action": "assertText", "selector": "[data-testid=\"home-title\"]", "text": "宝藏零食库" },
+    { "action": "input", "selector": "[data-testid=\"search-input\"]", "value": "薯片" },
+    { "action": "assertInput", "selector": "[data-testid=\"search-input\"]", "value": "薯片" },
+    { "action": "tap", "selector": "[data-testid=\"search-btn\"]" }
+  ]
+}
